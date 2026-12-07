@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manzi-code-explainer"
+version = "0.1.0"
+description = "Project #49 - Manzi's 100 GitHub Projects Roadmap"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Manzi Olivier", email = "manzi.dior@gmail.com" }]
+keywords = ["cli", "python", "manzi-olivier"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+code-explainer = "code_explainer:main"
+
+[project.urls]
+Homepage = "https://github.com/Manzi-ol/code-explainer"
+Releases = "https://github.com/Manzi-ol/code-explainer/releases"
+
+[tool.setuptools]
+py-modules = ["code_explainer"]
